@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beauty Product Price Comparison</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        table { border-collapse: collapse; width: 80%; margin: auto; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        h2 { text-align: center; }
+    </style>
+</head>
+<body>
+    <h2>Beauty Product Price Comparison</h2>
+    <table>
+        <tr>
+            <th>Product Name</th>
+            <th>Brand</th>
+            <th>Price (CAD)</th>
+            <th>Rating</th>
+            <th>Score</th>
+        </tr>
+        {% for product in products %}
+        <tr>
+            <td>{{ product.name }}</td>
+            <td>{{ product.brand }}</td>
+            <td>{{ product.price }}</td>
+            <td>{{ product.rating }}</td>
+            <td>{{ product.score }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
